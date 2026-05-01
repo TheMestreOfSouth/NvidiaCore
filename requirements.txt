@@ -1,0 +1,4 @@
+nvidia-ncore
+torch
+numpy
+Pillow
